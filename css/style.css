@@ -65,6 +65,38 @@ img {
 
 
 /* ===== EN-TÊTE ET MENU ===== */
+.entete {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  min-height: var(--hauteur-entete);
+  padding: 0 1rem;
+  background-color: var(--vert-fonce);
+  color: #fff;
+}
+
+.logo {
+  display: flex;
+  width: 150px;
+  height: 100px;
+}
+
+ul {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 50px;
+}
+
+a {
+  display: flex;
+  text-decoration: none;
+  color: var(--creme);
+}
 
 /* ===== CONTENU ===== */
 
