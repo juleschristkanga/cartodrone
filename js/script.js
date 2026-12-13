@@ -19,6 +19,16 @@
 // =========================================================
 
 // ===== MENU =====
+const entete = document.querySelector('.entete');
+const boutonBurger = document.querySelector('.burger');
+const menu = document.querySelector('#menu-principal');
+const liensMenu = document.querySelectorAll('.menu a');
+const sections = document.querySelectorAll('.etape');
+const boutonRetourHaut = document.querySelector('.retour-haut');
+const affichageLargeur = document.querySelector('#largeur');
+
+const SEUIL_BOUTON = 400; // en pixels : au-delà, le bouton « retour en haut » apparaît
+const LARGEUR_ORDINATEUR = 700; // même valeur que la media query du CSS
 
 
 // ===== OUTIL DE RECOMMANDATION (pages/recommandation.html) =====

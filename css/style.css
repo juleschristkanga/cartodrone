@@ -20,41 +20,51 @@
 /* ===== VARIABLES : charte graphique ===== */
 @import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
 
+:root {
+  --vert: #2e7d32;
+  --vert-fonce: #1b5e20;
+  --vert-clair: #e8f5e9;
+  --soleil: #f9a825;
+  --creme: #fffaf0;
+  --texte: #1f2a1f;
+  --hauteur-entete: 3.5rem;
+}
+
 
 /* ===== BASE ===== */
-* {
-  margin: 0;
-  padding: 0;
+*,
+*::before,
+*::after {
   box-sizing: border-box;
-  font-family: "Open Sans", sans-serif;
 }
 
 body {
-  background-position: center;
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, sans-serif;
+  line-height: 1.6;
+  color: var(--texte);
+  background-color: var(--creme);
 }
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 0.75rem;
+}
+
+/* ===== OUTIL : texte lisible seulement par les lecteurs d'écran ===== */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 
 /* ===== EN-TÊTE ET MENU ===== */
-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 20px 15%;
-  box-shadow: rgba(0, 0, 0, 0.1);
-}
-
-ul {
-  display: flex;
-  list-style: none;
-  gap: 10px;
-}
-
-ul li {
-  margin: 0 10px;
-}
-
-a {
-  text-decoration: none;
-}
 
 /* ===== CONTENU ===== */
 
