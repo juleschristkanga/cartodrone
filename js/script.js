@@ -29,8 +29,99 @@ const affichageLargeur = document.querySelector('#largeur');
 
 const SEUIL_BOUTON = 400; // en pixels : au-delà, le bouton « retour en haut » apparaît
 const LARGEUR_ORDINATEUR = 700; // même valeur que la media query du CSS
+window.addEventListener('scroll', () => {
+
+    if (window.scrollY > SEUIL_BOUTON) {
+        boutonRetourHaut.classList.remove('cache');
+    } else {
+        boutonRetourHaut.classList.add('cache');
+    }
+    console.log(window.scrollY);
+});
 
 
+
+function majBoutonRetourHaut() {
+    if (window.scrollY > SEUIL_BOUTON) {
+        boutonRetourHaut.classList.remove('cache');
+    } else {
+        boutonRetourHaut.classList.add('cache');
+    }
+
+}
+
+
+window.addEventListener('click', (event) => {
+    if (event.target === boutonRetourHaut) {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    }
+});
+
+function majMenuActif() {
+    let indexSectionActive = -1;
+    const seuil = entete.offsetHeight + 40;
+
+    sections.forEach((section, index) => {
+        const rect = section.getBoundingClientRect();
+        if (rect.top < seuil) {
+            indexSectionActive = index;
+        }
+    });
+
+    liensMenu.forEach((lien, index) => {
+        if (index === indexSectionActive) {
+            lien.classList.add('actif');
+            lien.setAttribute('aria-current', 'true');
+        } else {
+            lien.classList.remove('actif');
+            lien.removeAttribute('aria-current');
+        }
+    });
+}
+
+
+function toggleMenu() {
+    const isOpen = menu.classList.toggle('ouvert');
+    boutonBurger.setAttribute('aria-expanded', isOpen);
+}
+
+boutonBurger.addEventListener('click', toggleMenu);
+
+liensMenu.forEach((lien) => {
+    lien.addEventListener('click', () => {
+        menu.classList.remove('ouvert');
+        boutonBurger.setAttribute('aria-expanded', 'false');
+    });
+});
+
+document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') {
+        menu.classList.remove('ouvert');
+        boutonBurger.setAttribute('aria-expanded', 'false');
+    }
+});
+
+
+
+function majLargeur() {
+    affichageLargeur.textContent = window.innerWidth;
+
+    if (window.innerWidth >= LARGEUR_ORDINATEUR) {
+        menu.classList.remove('ouvert');
+        boutonBurger.setAttribute('aria-expanded', 'false');
+    }
+}
+window.addEventListener('resize', majLargeur);
+
+
+window.addEventListener('scroll', () => {
+    requestAnimationFrame(() => {
+        majMenuActif();
+    });
+});
 
 
 
