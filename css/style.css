@@ -98,6 +98,30 @@ a {
   color: var(--creme);
 }
 
+.burger {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 0.6rem;
+  border: 2px solid #fff;
+  border-radius: 0.4rem;
+  background: none;
+  cursor: pointer;
+}
+
+.burger-barre {
+  width: 1.4rem;
+  height: 3px;
+  background-color: #fff;
+}
+
+.burger:focus-visible,
+.retour-haut:focus-visible,
+.menu a:focus-visible {
+  outline: 3px solid var(--soleil);
+  outline-offset: 2px;
+}
+
 /* ===== CONTENU ===== */
 
 
