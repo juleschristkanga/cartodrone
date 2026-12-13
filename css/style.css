@@ -122,6 +122,71 @@ a {
   outline-offset: 2px;
 }
 
+/* Téléphone : le menu est caché tant que .ouvert n'est pas posée */
+.menu {
+  display: none;
+  width: 100%;
+}
+
+.menu.ouvert {
+  display: block;
+}
+
+.menu ul {
+  margin: 0;
+  padding: 0 0 0.75rem;
+  list-style: none;
+}
+
+.menu a {
+  display: block;
+  padding: 0.6rem 0.75rem;
+  border-left: 4px solid transparent;
+  color: #fff;
+  text-decoration: none;
+}
+
+.menu a:hover {
+  background-color: var(--vert);
+}
+
+/* Lien de la section visible */
+.menu a.actif {
+  border-left-color: var(--soleil);
+  background-color: var(--vert);
+  font-weight: bold;
+}
+
+/* Ordinateur : menu horizontal, plus de burger */
+@media (min-width: 700px) {
+  .burger {
+    display: none;
+  }
+
+  .menu {
+    display: block;
+    width: auto;
+  }
+
+  .menu ul {
+    display: flex;
+    gap: 0.25rem;
+    padding: 0;
+  }
+
+  .menu a {
+    border-left: 0;
+    border-bottom: 4px solid transparent;
+    padding: 1rem 0.75rem 0.75rem;
+  }
+
+  .menu a.actif {
+    border-bottom-color: var(--soleil);
+  }
+}
+
+
+
 /* ===== CONTENU ===== */
 
 
