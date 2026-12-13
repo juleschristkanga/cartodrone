@@ -66,6 +66,7 @@ img {
 
 /* ===== EN-TÊTE ET MENU ===== */
 .entete {
+  position: sticky;
   top: 0;
   z-index: 10;
   display: flex;
@@ -84,12 +85,7 @@ img {
   height: 100px;
 }
 
-ul {
-  display: flex;
-  align-items: center;
-  list-style: none;
-  gap: 50px;
-}
+
 
 a {
   display: flex;
@@ -188,13 +184,13 @@ h2 {
 
 
 /* ===== PIED DE PAGE ===== */
-.pied {
+footer {
   padding: 1.5rem 1rem;
   background-color: var(--vert-fonce);
   text-align: center;
 }
 
-.pied p {
+footer p {
   margin: 0.25rem 0;
 }
 
