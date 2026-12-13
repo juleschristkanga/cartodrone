@@ -188,12 +188,63 @@ a {
 
 
 /* ===== CONTENU ===== */
+main {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.accueil {
+  padding: 3rem 0 1rem;
+}
+
+h1,
+h2 {
+  line-height: 1.2;
+  color: var(--vert-fonce);
+}
+
+.etape {
+  min-height: 80vh;
+  padding: 2rem 0;
+  /* Quand on saute vers #sol, l'en-tête collant ne doit pas cacher le titre */
+  scroll-margin-top: var(--hauteur-entete);
+}
 
 
 /* ===== FORMULAIRES ===== */
 
 
 /* ===== PIED DE PAGE ===== */
+.pied {
+  padding: 1.5rem 1rem;
+  background-color: var(--vert-clair);
+  text-align: center;
+}
+
+.pied p {
+  margin: 0.25rem 0;
+}
+
+/* ===== BOUTON « RETOUR EN HAUT » ===== */
+.retour-haut {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  width: 3rem;
+  height: 3rem;
+  border: 0;
+  border-radius: 50%;
+  background-color: var(--soleil);
+  color: var(--texte);
+  font-size: 1.5rem;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.cache {
+  display: none;
+}
 
 
 /* ===== RESPONSIVE ===== */
