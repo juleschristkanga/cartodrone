@@ -66,7 +66,6 @@ img {
 
 /* ===== EN-TÊTE ET MENU ===== */
 .entete {
-  position: sticky;
   top: 0;
   z-index: 10;
   display: flex;
@@ -157,33 +156,6 @@ a {
   font-weight: bold;
 }
 
-/* Ordinateur : menu horizontal, plus de burger */
-@media (min-width: 700px) {
-  .burger {
-    display: none;
-  }
-
-  .menu {
-    display: block;
-    width: auto;
-  }
-
-  .menu ul {
-    display: flex;
-    gap: 0.25rem;
-    padding: 0;
-  }
-
-  .menu a {
-    border-left: 0;
-    border-bottom: 4px solid transparent;
-    padding: 1rem 0.75rem 0.75rem;
-  }
-
-  .menu a.actif {
-    border-bottom-color: var(--soleil);
-  }
-}
 
 
 
@@ -218,7 +190,7 @@ h2 {
 /* ===== PIED DE PAGE ===== */
 .pied {
   padding: 1.5rem 1rem;
-  background-color: var(--vert-clair);
+  background-color: var(--vert-fonce);
   text-align: center;
 }
 
@@ -236,7 +208,7 @@ h2 {
   border: 0;
   border-radius: 50%;
   background-color: var(--vert-fonce);
-  color: var(--texte);
+  color: var(--vert-clair);
   font-size: 1.5rem;
   cursor: pointer;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
@@ -248,3 +220,33 @@ h2 {
 
 
 /* ===== RESPONSIVE ===== */
+
+/* Ordinateur : menu horizontal, plus de burger */
+
+@media (min-width: 880px) {
+  .burger {
+    display: none;
+  }
+
+  .menu {
+    display: block;
+    width: auto;
+  }
+
+  .menu ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+    padding: 0;
+  }
+
+  .menu a {
+    border-left: 0;
+    border-bottom: 4px solid transparent;
+    padding: 1rem 0.75rem 0.75rem;
+  }
+
+  .menu a.actif {
+    border-bottom-color: var(--soleil);
+  }
+}

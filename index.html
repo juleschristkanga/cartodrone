@@ -17,7 +17,11 @@
 
 
   <header class="entete" id="haut">
-    <img src="images/Logo.png" class="logo">
+    <!-- logo du site -->
+    <a href="index.html" class="logo">
+      <img src="images/Logo.png" class="logo" alt="Logo du site CartoDrone">
+    </a>
+    <!-- Bouton burger -->
     <button class="burger" type="button" aria-expanded="false" aria-controls="menu-principal">
       <span class="burger-barre" aria-hidden="true"></span>
       <span class="burger-barre" aria-hidden="true"></span>
@@ -107,6 +111,8 @@
   </main>
 
   <footer>
+    <!-- ===== BOUTON « RETOUR EN HAUT » : caché au départ (classe cache) ===== -->
+    <button class="retour-haut cache" type="button" aria-label="Retour en haut de la page">↑</button>
     <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
   </footer>
 </body>
