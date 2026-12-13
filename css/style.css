@@ -235,7 +235,7 @@ h2 {
   height: 3rem;
   border: 0;
   border-radius: 50%;
-  background-color: var(--soleil);
+  background-color: var(--vert-fonce);
   color: var(--texte);
   font-size: 1.5rem;
   cursor: pointer;

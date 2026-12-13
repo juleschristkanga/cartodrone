@@ -30,6 +30,35 @@ const affichageLargeur = document.querySelector('#largeur');
 const SEUIL_BOUTON = 400; // en pixels : au-delà, le bouton « retour en haut » apparaît
 const LARGEUR_ORDINATEUR = 700; // même valeur que la media query du CSS
 
+window.addEventListener('scroll', () => {
+
+    if (window.scrollY > SEUIL_BOUTON) {
+        boutonRetourHaut.classList.remove('cache');
+    } else {
+        boutonRetourHaut.classList.add('cache');
+    }
+    console.log(window.scrollY);
+});
+function majBoutonRetourHaut() {
+    if (window.scrollY > SEUIL_BOUTON) {
+        boutonRetourHaut.classList.remove('cache');
+    } else {
+        boutonRetourHaut.classList.add('cache');
+    }
+
+}
+
+window.addEventListener('click', (event) => {
+    if (event.target === boutonRetourHaut) {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    }
+});
+
+
+
 
 // ===== OUTIL DE RECOMMANDATION (pages/recommandation.html) =====
 
