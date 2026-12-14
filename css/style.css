@@ -79,6 +79,14 @@ img {
   color: #fff;
 }
 
+.banniere {
+  background-image: url('/images/banniere.png');
+  object-fit: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+}
+
 .logo {
   display: flex;
   width: 150px;
