@@ -369,9 +369,6 @@ footer p {
   background: url("/images/carto.jpg") center / cover no-repeat;
 }
 
-.hero-content {
-  max-width: 1000px;
-}
 
 .hero h1 {
   font-size: clamp(2rem, 5vw, 3.5rem);
@@ -400,39 +397,6 @@ footer p {
 }
 
 
-@keyframes fadeSlideUp {
-  from {
-    opacity: 0;
-    transform: translateY(24px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
-.hero-content h1,
-.hero-content h2,
-.hero-content p,
-.hero-content .hero-btn {
-  opacity: 0;
-  animation: fadeSlideUp 0.7s ease-out forwards;
-}
-
-.hero-content h1 {
-  animation-delay: 0.1s;
-}
-
-.hero-content p {
-  animation-delay: 0.3s;
-}
-
-.hero-content .hero-btn {
-  animation-delay: 0.5s;
-}
-
-
 
 
 /* ===== CONSEILS ===== */
@@ -455,11 +419,9 @@ footer p {
 }
 
 .arrange {
+  display: flex;
+  flex-wrap: wrap;
   color: var(--vert-fonce);
-}
-
-.texth {
-  color: #f9a825;
 }
 
 
