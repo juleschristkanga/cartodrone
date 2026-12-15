@@ -27,7 +27,11 @@
   --soleil: #f9a825;
   --creme: #fffaf0;
   --texte: #1f2a1f;
+  --carte: #ffffff;
+  --ombre: 0 2px 8px rgba(0, 0, 0, 0.12);
+  --ombre-forte: 0 12px 24px rgba(0, 0, 0, 0.2);
   --hauteur-entete: 3.5rem;
+  --rayon: 0.75rem;
 }
 
 
@@ -188,14 +192,6 @@ main {
   padding: 0 1rem;
 }
 
-.accueil {
-  display: flex;
-  flex-direction: row;
-  gap: 20px;
-  padding: 10px;
-  margin-left: 10px;
-  margin-right: 10px;
-}
 
 h1,
 h2 {
@@ -203,12 +199,6 @@ h2 {
   color: var(--vert-fonce);
 }
 
-.etape {
-  min-height: 80vh;
-  padding: 2rem 0;
-  /* Quand on saute vers #sol, l'en-tête collant ne doit pas cacher le titre */
-  scroll-margin-top: var(--hauteur-entete);
-}
 
 
 /* ===== FORMULAIRES ===== */
@@ -316,46 +306,21 @@ footer p {
 }
 
 
+
+
+
 .hero {
   display: flex;
   min-height: 650px;
   align-items: center;
   padding: 60px 8%;
-  background: linear-gradient(90deg, rgba(10, 35, 20, 0.88));
+
 }
 
 /*CONTENU*/
 .hero-contenu {
   max-width: 750px;
   color: white;
-}
-
-.hero-tag {
-  display: inline-block;
-  color: #B9DFA6;
-  font-size: 13px;
-  font-weight: bold;
-  letter-spacing: 2px;
-  margin-bottom: 25px;
-
-}
-
-.hero h1 {
-  font-size: clamp(35px, 5vw, 65px);
-  line-height: 1.15;
-  margin-bottom: 25px;
-}
-
-.hero h1 span {
-  color: #73c26a;
-  display: block;
-}
-
-.hero p {
-  font-size: 18px;
-  line-height: 1.8;
-  max-width: 620px;
-  margin-bottom: 35px;
 }
 
 
@@ -465,4 +430,42 @@ footer p {
 
 .hero-content .hero-btn {
   animation-delay: 0.5s;
+}
+
+
+
+
+/* ===== CONSEILS ===== */
+.conseils-grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 1.5rem;
+}
+
+.conseil {
+  padding: 1.25rem;
+  border-left: 6px solid var(--soleil);
+  border-radius: var(--rayon);
+  background: var(--carte);
+  box-shadow: var(--ombre);
+}
+
+.conseil p {
+  margin: 0;
+}
+
+.arrange {
+  color: var(--vert-fonce);
+}
+
+.texth {
+  color: #f9a825;
+}
+
+
+.page-navigation {
+  display: flex;
+  flex-direction: row;
+  gap: 800px;
+  font-size: 1.3rem;
 }
