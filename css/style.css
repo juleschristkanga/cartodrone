@@ -23,6 +23,8 @@
 :root {
   --vert: #2e7d32;
   --vert-fonce: #1b5e20;
+  --green: #398653;
+  --muted: #63756a;
   --vert-clair: #e8f5e9;
   --soleil: #f9a825;
   --creme: #fffaf0;
@@ -32,6 +34,7 @@
   --ombre-forte: 0 12px 24px rgba(0, 0, 0, 0.2);
   --hauteur-entete: 3.5rem;
   --rayon: 0.75rem;
+
 }
 
 
@@ -430,4 +433,70 @@ footer p {
   flex-direction: row;
   gap: 800px;
   font-size: 1.3rem;
+}
+
+.page-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 430px;
+  background: #e9f1e4;
+}
+
+
+.page-copy {
+  padding: 65px max(7vw, 30px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.page-copy h1 {
+  font-size: clamp(2.5rem, 4.5vw, 4.2rem);
+  color: var(--forest);
+}
+
+.page-copy p {
+  max-width: 520px;
+  color: var(--muted);
+}
+
+.kicker {
+  color: var(--vert);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.76rem;
+  margin-bottom: 10px;
+}
+
+
+.fact-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.fact {
+  background: white;
+  border-radius: 15px;
+  padding: 17px;
+  border: 1px solid #e3ece0;
+}
+
+.fact strong {
+  display: block;
+  color: var(--vert);
+  font-family: Georgia, serif;
+  font-size: 1.15rem;
+}
+
+.fact span {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.page-image {
+  min-height: 280px;
+  max-height: 320px;
 }
