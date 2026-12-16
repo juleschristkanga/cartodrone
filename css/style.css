@@ -474,15 +474,15 @@ footer p {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 14px;
-  margin-top: 28px;
+  margin-top: 10px;
 }
 
 .fact {
   background: white;
+  text-align: center;
   border-radius: 15px;
-  width: 250px;
-  padding: 17px;
   border: 1px solid #e3ece0;
+  width: 200px;
 }
 
 .fact strong {
@@ -498,8 +498,7 @@ footer p {
 }
 
 .page-image {
-  padding-top: 70px;
+  padding-top: 100px;
   padding-right: 30px;
-  min-height: 300px;
-  max-height: 400px;
+  width: 650px;
 }
