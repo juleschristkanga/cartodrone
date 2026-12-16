@@ -480,6 +480,7 @@ footer p {
 .fact {
   background: white;
   border-radius: 15px;
+  width: 250px;
   padding: 17px;
   border: 1px solid #e3ece0;
 }
@@ -497,6 +498,8 @@ footer p {
 }
 
 .page-image {
-  min-height: 280px;
-  max-height: 320px;
+  padding-top: 70px;
+  padding-right: 30px;
+  min-height: 300px;
+  max-height: 400px;
 }
