@@ -495,12 +495,6 @@ footer p {
   width: 650px;
 }
 
-.etape {
-  display: flex;
-  flex-direction: row;
-  gap: 20px;
-
-}
 
 .tranforme {
   color: var(--vert);
@@ -523,4 +517,39 @@ footer p {
 
 .text-block p {
   color: var(--muted);
+}
+
+.etape {
+  display: flex;
+  background-color: #eaf3e5;
+  text-align: justify;
+  margin-top: 40px;
+  padding-left: 100px;
+  align-content: center;
+  padding-bottom: 10px;
+
+}
+
+.section-bloc {
+  text-align: justify;
+  color: #000000;
+}
+
+.alignement {
+  display: flex;
+  object-fit: cover;
+  align-items: end;
+  margin-left: 20px;
+  padding-right: 50px;
+}
+
+.sect {
+  padding: 76px 0;
+}
+
+.intro-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 34px;
+  align-items: center;
 }
