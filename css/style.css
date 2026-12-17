@@ -340,19 +340,6 @@ footer p {
 }
 
 
-@keyframes flottementHero {
-
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-
-  50% {
-    transform: translateY(-12px);
-
-  }
-
-}
 
 @media (prefers-reduced-motion: reduce) {
   .hero {
@@ -413,7 +400,7 @@ footer p {
 }
 
 
-.hero h1 {
+.hero h2 {
   font-size: clamp(2rem, 5vw, 3.5rem);
   line-height: 1.15;
   margin-bottom: 1rem;
