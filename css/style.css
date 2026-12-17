@@ -659,6 +659,9 @@ footer p {
 }
 
 .image {
-  width: 800px;
+  display: flex;
+  object-fit: cover;
+  width: 2800px;
+  height: 300px;
   margin-right: 80px;
 }
