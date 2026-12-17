@@ -504,7 +504,7 @@ footer p {
 .page-image {
   padding-top: 100px;
   padding-right: 30px;
-  width: 650px;
+
 }
 
 
@@ -579,7 +579,7 @@ footer p {
   height: 390px;
   border-radius: var(--radius);
   overflow: hidden;
-  box-shadow: var(--shadow);
+
   position: relative;
 }
 
