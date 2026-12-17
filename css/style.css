@@ -158,6 +158,7 @@ a {
 .menu {
   display: none;
   width: 100%;
+
 }
 
 .menu.ouvert {
@@ -253,6 +254,7 @@ footer p {
     display: none;
   }
 
+
   .logo {
     display: flex;
     width: 150px;
@@ -270,6 +272,7 @@ footer p {
   .menu {
     display: block;
     width: auto;
+    transform: translateY(-2px);
   }
 
   .menu ul {
@@ -306,7 +309,11 @@ footer p {
 }
 
 
-
+.payer {
+  display: flex;
+  padding-top: 50px;
+  margin-top: 20px;
+}
 
 
 .hero {
