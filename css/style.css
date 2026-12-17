@@ -25,15 +25,19 @@
   --vert-fonce: #1b5e20;
   --green: #398653;
   --muted: #63756a;
+  --leaf: #b9d9b4;
   --vert-clair: #e8f5e9;
   --soleil: #f9a825;
   --creme: #fffaf0;
   --texte: #1f2a1f;
   --carte: #ffffff;
+
   --ombre: 0 2px 8px rgba(0, 0, 0, 0.12);
   --ombre-forte: 0 12px 24px rgba(0, 0, 0, 0.2);
   --hauteur-entete: 3.5rem;
   --rayon: 0.75rem;
+  --shadow: 0 14px 35px rgba(23, 77, 50, 0.1);
+  --radius: 22px;
 
 }
 
@@ -123,6 +127,7 @@ a {
   display: flex;
   text-decoration: none;
   color: var(--creme);
+
 }
 
 .burger {
@@ -591,8 +596,36 @@ footer p {
   background: #eaf3e5;
   border-radius: var(--radius);
   padding: 30px;
+
 }
 
 .info-panel p {
   color: var(--muted);
+}
+
+
+.btn-primary {
+  background: #174d32;
+  color: white;
+  border: 2px solid #174d32;
+  box-shadow: 0 5px 15px rgba(23, 77, 50, 0.15);
+  width: 110px;
+}
+
+.btnt {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+  padding: 13px 20px;
+  border-radius: 30px;
+  background: var(--leaf);
+  color: var(--vert);
+  font-weight: 800;
+  transition: 0.2s;
+}
+
+.btnt:hover {
+  transform: translateY(-2px);
+  background: var(--leaf)
 }
