@@ -373,7 +373,7 @@ footer p {
   text-align: center;
   padding: 2rem;
   color: #ffffff;
-  background: url("/images/carto.jpg") center / cover no-repeat;
+  background: url("/images/Bannieres3.jpg") center / cover no-repeat;
 }
 
 
@@ -635,4 +635,9 @@ footer p {
 .btnt:hover {
   transform: translateY(-2px);
   background: var(--leaf)
+}
+
+.image {
+  width: 800px;
+  margin-right: 80px;
 }
