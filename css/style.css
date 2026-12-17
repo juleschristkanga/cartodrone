@@ -262,7 +262,6 @@ footer p {
     padding: 10px
   }
 
-
   .menu {
     display: block;
     width: auto;
@@ -299,13 +298,6 @@ footer p {
     border-bottom-left-radius: 10px;
   }
 
-  .accueil {
-    display: flex;
-    flex-direction: row;
-    gap: 10px;
-    padding: 3rem 0 1rem;
-
-  }
 }
 
 
@@ -460,7 +452,7 @@ footer p {
   color: var(--muted);
 }
 
-.kicker {
+.transformation {
   color: var(--vert);
   font-weight: 800;
   text-transform: uppercase;
@@ -470,7 +462,7 @@ footer p {
 }
 
 
-.fact-strip {
+.jules {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 14px;
@@ -501,4 +493,32 @@ footer p {
   padding-top: 100px;
   padding-right: 30px;
   width: 650px;
+}
+
+
+
+
+.callout {
+  padding: 25px;
+  background: var(--forest);
+  color: white;
+  border-radius: 20px;
+}
+
+.callout h3 {
+  color: white;
+}
+
+.callout p {
+  color: #e0eee0;
+  margin-bottom: 0;
+}
+
+.kicker {
+  color: var(--green);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.76rem;
+  margin-bottom: 10px;
 }
