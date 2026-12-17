@@ -321,7 +321,43 @@ footer p {
   min-height: 650px;
   align-items: center;
   padding: 60px 8%;
+  animation: apparitionHero 1.5s ease-out,
+    flottementHero 4s ease-in-out 1.5s infinite;
 
+}
+
+
+@keyframes apparitionHero {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+@keyframes flottementHero {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero {
+    animation: none;
+  }
 }
 
 /*CONTENU*/
@@ -402,8 +438,6 @@ footer p {
 .hero-btn:hover {
   background-color: var(--soleil);
 }
-
-
 
 
 /* ===== CONSEILS ===== */
