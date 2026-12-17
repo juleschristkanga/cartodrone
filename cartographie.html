@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
+    <meta name="description"
+        content="CartoDrone : cartographie par drone d'une parcelle, fosse pédologique, analyses du sol et outil de recommandation de cultures.">
+    <title>Cartographie | CartoDrone</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+    <link href="/images/Logo.png" rel="icon">
+</head>
+
+<body>
+    <header class="entete" id="haut">
+        <!-- logo du site -->
+        <a href="index.html" class="logo">
+            <img src="images/Logo.png" class="logo" alt="Logo du site CartoDrone">
+        </a>
+        <!-- Bouton burger -->
+        <button class="burger" type="button" aria-expanded="false" aria-controls="menu-principal">
+            <span class="burger-barre" aria-hidden="true"></span>
+            <span class="burger-barre" aria-hidden="true"></span>
+            <span class="burger-barre" aria-hidden="true"></span>
+            <span class="sr-only">Menu</span>
+        </button>
+        <nav aria-label="Menu principal" class="menu" id="menu-principal">
+            <ul class="nav btn" role="navigation" aria-label="Menu principal">
+                <li><a href="index.html">ACCUEIL</a></li>
+                <li><a href="pages/cartographie.html" aria-current="page">CARTOGRAPHIE</a></li>
+                <li><a href="pages/fosse.html">FOSSE PEDAGOGIQUE</a></li>
+                <li><a href="pages/analyses.html">ANALYSE DU SOL</a></li>
+                <li><a href="pages/recommandation.html">RECOMMANDATION</a></li>
+                <li><a href="pages/a-propos.html">À PROPOS</a></li>
+                <li><a href="pages/contact.html" class="hero-btn">CONTACT</a></li>
+            </ul>
+        </nav>
+
+    </header>
+    <main>
+
+        </section>
+
+        <section class="accueil">
+
+            <div class="page-copy">
+                <h1 class="transformation">Découvrez la cartographie</h1>
+                <p> La cartographie est l'ensemble des techniques qui permettent de représenter un espace
+                    géographique sur une carte afin de mieux le connaître, de l'étudier et de l'organiser.
+                    Elle consiste aà collecter, analyser et représenter des informations sur un territoire.
+            </div>
+            <div class="payer">
+                <img src="images/bann.jpg">
+            </div>
+        </section>
+
+        <section class="etape">
+            <div class="images"><img src="images/cartographie.png"> </div>
+
+            <div>
+                <h2 class="alignement">Les ouitils de la cartographie.</h2>
+                <p class="alignement">Les outils de la cartographie sont les équipements, les instruments et les
+                    logiciels utilisés pour collecter, mesurer, traiter, analyser et représenter les information
+                    géographique d'un territoire.
+                    Dans le domaine agricole, ils permettent notamment de délimiter une parcelle, de calculer sa
+                    superficie, d'étudier son relief et de produire une carte pour faciliter les décisions agricoles.
+                    Le drone, le GPS ou encore GNSS, le smartphone ou la tablette sont les outils les plus utilisés.
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="etape">
+            <div>
+                <h2 class="alignement">Comment faire une bonne cartographie ?</h2>
+                <p class="alignement">Réaliser une bonne cartographie consiste à collecter des données géographiques
+                    fiables, à effectuer des mesures précises et à représenter correctement les caractéristiques d'une
+                    parcelle sur une carte.
+                </p>
+
+            </div>
+            <div class="images"><img src="images/cartog.jpeg"> </div>
+
+        </section>
+
+        <section class="etape">
+            <div><video src="videos/cartodrone.mp4" autoplay controls loop> </div>
+
+            <div>
+                <h2 class="alignement">Pourquoi faire une bonne cartographie ?</h2>
+                <p class="alignement">Faire une bonne cartographie agricole permet de mieux comprendre une parcelle
+                    agricole et
+                    d'aider les agriculteurs à prendre de meilleures décisions, de mieux connaitre son organisation, ses
+                    dimensions, ses caractéristiques et ses particularités.
+                    Nous vous montrons un exemple de cartographie par drone.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <section class="etape">
+            <div>
+                <h2 class="alignement">Importer les données obtenues dans QGIS </h2>
+                <p class="alignement">
+                </p>
+
+            </div>
+            <div class="images"><img src="images/cartog.jpeg"> </div>
+
+        </section>
+
+
+        <!-- ===== CONSEILS (contenu statique : il apparaît aussi au défilement, US4) ===== -->
+        <section class="conseils" id="conseils" aria-labelledby="titre-conseils">
+            <h2 id="titre-conseils">Ce qu'il faut retenirde la cartographie :</h2>
+            <div class="conseils-grille">
+                <article class="conseil" data-revele>
+                    <h3>Cartographier</h3>
+                    <p>La cartographie peut se faire par drone ou par GPS afin de delimiter la parcelle et avoir une
+                        localisation.
+                    </p>
+                </article>
+                <article class="conseil">
+                    <h3>Creuser une fosse</h3>
+                    <p>Pour nous permettre de connaitre les types de sol et aussi faire de prélèvement pour l'analyse du
+                        sol.
+                    </p>
+                </article>
+                <article class="conseil">
+                    <h3>Analyser les échantillons de sol prélevé.</h3>
+                    <p>Ne replantez pas la même famille au même endroit deux ans de suite : le sol et les plantes se
+                        fatiguent
+                        moins.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- TODO :
+      Présentez le projet et son intérêt : à quoi sert ce site, pour qui
+      (futurs élèves du cours de pédologie, agriculteurs), ce qu'on y apprend.
+      Donnez un accès direct aux trois catégories (cartographie, fosse,
+      analyses du sol) et à l'outil de recommandation. -->
+
+        <section class="section">
+            <div class="container">
+                <div class="info">
+                    <div class="forme">Poursuivre l'exploitation</div>
+                    <h2>Continuer l'aventure avec nous</h2>
+                    <p>Decouvrez plus en détail comment faire une cartographie par drone ou par GPS</p>
+
+                    <div class="page-navigation">
+                        <a href="index.html" class="arrange">← Retounez au menu </menu></a>
+                        <a href="cartographie.html" class="arrange">comprendre la catographie →</a>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <!-- ===== BOUTON « RETOUR EN HAUT » : caché au départ (classe cache) ===== -->
+        <button class="retour-haut cache" type="button" aria-label="Retour en haut de la page">↑</button>
+        <footer class="site-footer">
+            <div class="footer-tag">
+                <img src="/images/Logo.png" width="150px">
+            </div>
+            <div>
+                CartoDrone · Brief 3 · Décembre 2026 · Jules Christ KANGA
+            </div>
+        </footer>
+</body>
+
+</html>
