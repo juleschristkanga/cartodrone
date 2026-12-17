@@ -503,12 +503,24 @@ footer p {
 }
 
 .tranforme {
-  display: flex;
-  width: 500px;
+  color: var(--vert);
 }
 
 .kanga {
   display: flex;
   width: 400px;
   height: 300px;
+}
+
+.kicker {
+  color: var(--green);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.76rem;
+  margin-bottom: 10px;
+}
+
+.text-block p {
+  color: var(--muted);
 }
