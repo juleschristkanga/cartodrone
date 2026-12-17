@@ -495,30 +495,20 @@ footer p {
   width: 650px;
 }
 
+.etape {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
 
-
-
-.callout {
-  padding: 25px;
-  background: var(--forest);
-  color: white;
-  border-radius: 20px;
 }
 
-.callout h3 {
-  color: white;
+.tranforme {
+  display: flex;
+  width: 500px;
 }
 
-.callout p {
-  color: #e0eee0;
-  margin-bottom: 0;
-}
-
-.kicker {
-  color: var(--green);
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
-  font-size: 0.76rem;
-  margin-bottom: 10px;
+.kanga {
+  display: flex;
+  width: 400px;
+  height: 300px;
 }
