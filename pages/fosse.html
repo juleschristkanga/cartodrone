@@ -1,43 +1,181 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Réaliser une fosse pédologique et lire les horizons du sol : méthode, observations et photos de terrain.">
-  <title>Fosse pédologique — CartoDrone</title>
+  <meta name="description"
+    content="CartoDrone : cartographie par drone d'une parcelle, fosse pédologique, analyses du sol et outil de recommandation de cultures.">
+  <title>Cartographie | CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
+  <link href="../images/Logo.png" rel="icon">
 </head>
+
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html" aria-current="page">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
+  <header class="entete" id="haut">
+    <!-- logo du site -->
+    <a href="../index.html" class="logo">
+      <img src="../images/Logo.png" class="logo" alt="Logo du site CartoDrone">
+    </a>
+    <!-- Bouton burger -->
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu-principal">
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="sr-only">Menu</span>
+    </button>
+    <nav aria-label="Menu principal" class="menu" id="menu-principal">
+      <ul class="nav btn" role="navigation" aria-label="Menu principal">
+        <li><a href="../index.html">ACCUEIL</a></li>
+        <li><a href="cartographie.html" aria-current="page">CARTOGRAPHIE</a></li>
+        <li><a href="pages/fosse.html">FOSSE PEDAGOGIQUE</a></li>
+        <li><a href="pages/analyses.html">ANALYSE DU SOL</a></li>
+        <li><a href="pages/recommandation.html">RECOMMANDATION</a></li>
+        <li><a href="pages/a-propos.html">À PROPOS</a></li>
+        <li><a href="pages/contact.html" class="hero-btn">CONTACT</a></li>
       </ul>
     </nav>
-  </header>
 
+  </header>
   <main>
-    <h1>La fosse pédologique</h1>
+
+    </section>
+
+    <section class="accueil">
+
+      <div class="page-copy">
+        <h1 class="transformation">Découvrez la cartographie</h1>
+        <p> La cartographie est l'ensemble des techniques qui permettent de représenter un espace
+          géographique sur une carte afin de mieux le connaître, de l'étudier et de l'organiser.
+          Elle consiste aà collecter, analyser et représenter des informations sur un territoire.
+      </div>
+      <div class="payer">
+        <img src="../images/bann.jpg">
+      </div>
+    </section>
+
+    <section class="etape">
+      <div class="images"><img src="../images/cartographie.png"> </div>
+
+      <div>
+        <h2 class="alignement">Les ouitils de la cartographie.</h2>
+        <p class="alignement">Les outils de la cartographie sont les équipements, les instruments et les
+          logiciels utilisés pour collecter, mesurer, traiter, analyser et représenter les information
+          géographique d'un territoire.
+          Dans le domaine agricole, ils permettent notamment de délimiter une parcelle, de calculer sa
+          superficie, d'étudier son relief et de produire une carte pour faciliter les décisions agricoles.
+          Le drone, le GPS ou encore GNSS, le smartphone ou la tablette sont les outils les plus utilisés.
+        </p>
+
+      </div>
+
+    </section>
+
+    <section class="etape">
+      <div>
+        <h2 class="alignement">Comment faire une bonne cartographie ?</h2>
+        <p class="alignement">Réaliser une bonne cartographie consiste à collecter des données géographiques
+          fiables, à effectuer des mesures précises et à représenter correctement les caractéristiques d'une
+          parcelle sur une carte.
+        </p>
+
+      </div>
+      <div class="images"><img src="../images/cartog.jpeg"> </div>
+
+    </section>
+
+    <section class="etape">
+      <div><video src="../videos/cartodrone.mp4" autoplay controls loop> </div>
+
+      <div>
+        <h2 class="alignement">Pourquoi faire une bonne cartographie ?</h2>
+        <p class="alignement">Faire une bonne cartographie agricole permet de mieux comprendre une parcelle
+          agricole et
+          d'aider les agriculteurs à prendre de meilleures décisions, de mieux connaitre son organisation, ses
+          dimensions, ses caractéristiques et ses particularités.
+          Nous vous montrons un exemple de cartographie par drone.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <section class="etape">
+      <div>
+        <h2 class="alignement">Importer les données obtenues dans QGIS </h2>
+        <p class="alignement">Commence par maîtrîser trois opération essentielles dans QGIS: importer les
+          coordonnés GPS, créer le polygone de la parcelle et calculer sa superficie. Ce sont les bases
+          indispensables avant de passer aux analyses topographiques plus avancées.
+          Après avoir importé les données dans QGIS, on vérifie, on organise et on les exploite pour
+          construire la carte agricole.
+        </p>
+
+      </div>
+      <div class="image"><img src="../images/IMQGS.jpg"> </div>
+
+    </section>
+
+
+    <!-- ===== CONSEILS (contenu statique : il apparaît aussi au défilement, US4) ===== -->
+    <section class="conseils" id="conseils" aria-labelledby="titre-conseils">
+      <h2 id="titre-conseils">Ce qu'il faut retenir de la cartographie :</h2>
+      <div class="conseils-grille">
+        <article class="conseil" data-revele>
+          <h3>Collecter des données</h3>
+          <p>Il faut collecter des données fiables sur la parcelle à l'aide du drone, du GPS et des
+            observations de terrain.
+          </p>
+        </article>
+        <article class="conseil">
+          <h3>Traitement des données</h3>
+          <p>Les données collectées doivent être traitées et analysées avec des logiciels comme Pix4D et QGIS
+          </p>
+        </article>
+        <article class="conseil">
+          <h3>L'interpretation et la prise de décision</h3>
+          <p>Il faut savoir interpréter les resultats pour prendre de bonnes décisions agricoles.</p>
+        </article>
+      </div>
+    </section>
 
     <!-- TODO :
-      Expliquez comment réaliser une fosse pédologique et décrivez les horizons
-      observés (profondeur, couleur, texture, structure, racines), avec vos photos,
-      votre capsule vidéo et au moins un lien vers une ressource web fiable.
-      Le détail complet va dans docs/rapport-fosse.md.
-    -->
+      Présentez le projet et son intérêt : à quoi sert ce site, pour qui
+      (futurs élèves du cours de pédologie, agriculteurs), ce qu'on y apprend.
+      Donnez un accès direct aux trois catégories (cartographie, fosse,
+      analyses du sol) et à l'outil de recommandation. -->
+
+    <section class="section">
+      <div class="container">
+        <div class="info">
+          <div class="forme">Prêt a continuer l'aventure ?</div>
+          <h2>Continuer l'aventure avec nous</h2>
+          <p>Decouvrez Comment faire une fosse pédologique avant toutes études et toutes exploitations du sol.
+          </p>
+
+          <div class="page-navigation">
+            <a href="index.html" class="arrange">← Retounez a l'accueil </menu></a>
+            <a href="cartographie.html" class="arrange">comprendre la fosse →</a>
+          </div>
+        </div>
+      </div>
+
+    </section>
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
-  </footer>
+    <!-- ===== BOUTON « RETOUR EN HAUT » : caché au départ (classe cache) ===== -->
+    <button class="retour-haut cache" type="button" aria-label="Retour en haut de la page">↑</button>
+    <footer class="site-footer">
+      <div class="footer-tag">
+        <img src="/images/Logo.png" width="150px">
+      </div>
+      <div>
+        CartoDrone · Brief 3 · Décembre 2026 · Jules Christ KANGA
+      </div>
+    </footer>
 </body>
+
 </html>
