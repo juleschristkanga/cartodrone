@@ -49,8 +49,13 @@
   box-sizing: border-box;
 }
 
+.html {
+  width: 350px;
+}
+
 body {
   margin: 0;
+  width: 350px;
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, sans-serif;
   line-height: 1.6;
   color: var(--texte);
@@ -127,7 +132,6 @@ a {
   display: flex;
   text-decoration: none;
   color: var(--creme);
-
 }
 
 .burger {
@@ -215,7 +219,7 @@ h2 {
 
 /* ===== PIED DE PAGE ===== */
 footer {
-  padding: 1.5rem 1rem;
+  padding: 1rem 1rem;
   background-color: var(--vert-fonce);
   text-align: center;
 }
@@ -254,6 +258,33 @@ footer p {
     display: none;
   }
 
+  .logo {
+    display: flex;
+    width: 70px;
+    height: 50px;
+  }
+
+
+
+
+  body {
+    margin: 0;
+    width: 100%;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, sans-serif;
+    line-height: 1.6;
+    color: var(--texte);
+    background-color: var(--creme);
+  }
+
+  footer {
+    padding: 1.5rem 1rem;
+    background-color: var(--vert-fonce);
+    text-align: center;
+  }
+
+  footer p {
+    margin: 0.25rem 0;
+  }
 
   .logo {
     display: flex;
@@ -341,11 +372,6 @@ footer p {
 
 
 
-@media (prefers-reduced-motion: reduce) {
-  .hero {
-    animation: none;
-  }
-}
 
 /*CONTENU*/
 .hero-contenu {
@@ -354,9 +380,6 @@ footer p {
 }
 
 
-.section {
-  padding: 76px;
-}
 
 .container {
   width: mn(1180px, 92%);

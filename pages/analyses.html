@@ -6,42 +6,170 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
   <meta name="description"
-    content="Résultats et interprétation des analyses physico-chimiques du sol de la parcelle : pH, azote, phosphore, potassium, matière organique.">
-  <title>Analyses du sol — CartoDrone</title>
+    content="CartoDrone : cartographie par drone d'une parcelle, fosse pédologique, analyses du sol et outil de recommandation de cultures.">
+  <title>Analyses | CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
+  <link href="../images/Logo.png" rel="icon">
 </head>
 
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html" aria-current="page">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
+  <header class="entete" id="haut">
+    <!-- logo du site -->
+    <a href="../index.html" class="logo">
+      <img src="../images/Logo.png" class="logo" alt="Logo du site CartoDrone">
+    </a>
+    <!-- Bouton burger -->
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu-principal">
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="sr-only">Menu</span>
+    </button>
+    <nav aria-label="Menu principal" class="menu" id="menu-principal">
+      <ul class="nav btn" role="navigation" aria-label="Menu principal">
+        <li><a href="../index.html">ACCUEIL</a></li>
+        <li><a href="cartographie.html">CARTOGRAPHIE</a></li>
+        <li><a href="fosse.html" aria-current="page">FOSSE PEDAGOGIQUE</a></li>
+        <li><a href="analyses.html">ANALYSE DU SOL</a></li>
+        <li><a href="recommandation.html">RECOMMANDATION</a></li>
+        <li><a href="a-propos.html">À PROPOS</a></li>
+        <li><a href="contact.html" class="hero-btn">CONTACT</a></li>
       </ul>
     </nav>
-  </header>
 
+  </header>
   <main>
-    <h1>Analyses du sol</h1>
+
+    </section>
+
+    <section class="accueil">
+
+      <div class="page-copy">
+        <h1 class="transformation">Découvrez la fosse pédologique</h1>
+        <p> La fosse pédologique est une excavation réalisée dans le sol afin d'observer directement ses différentes
+          couches, appelées horizons pédologiques, depuis la surface jusqu'à une certaine profondeur.
+          Elle permet d'étudier les caractéristiques physiques morphologiques et biologiques du sol afin de mieux
+          comprendre son état et son aptitude à accueillir une culture agricole
+      </div>
+      <div class="payer">
+        <img src="../images/fosse.jpg">
+      </div>
+    </section>
+
+    <section class="etape">
+      <div class="images"><img src="../images/tfosse.jpeg"> </div>
+
+      <div>
+        <h2 class="alignement">Importance d'une fosse</h2>
+        <p class="alignement">Une fosse pédologique est une étape essentielle dans l'étude préalable d'un terrain
+          agricole. Elle permet de connaître les caractéristiques du sol en profondeur afin de déterminer si celui-ci
+          est favorable au développement des cutltures.
+        </p>
+
+      </div>
+
+    </section>
+
+    <section class="etape">
+      <div>
+        <h2 class="alignement">Quelles dimensions de fosse?</h2>
+        <p class="alignement">La fosse est généralement creuser a 1m20 de profondeur sur 1m² afin d'extraire de
+          la terre ou de la roche, ou la cavité qui en résukte pour mettre à nu le profil vertical du sol.
+        </p>
+
+      </div>
+      <div class="images"><img src="../images/explication.jpeg"> </div>
+
+    </section>
+
+    <section class="etape">
+      <div><video src="../videos/fosse.mp4" autoplay controls loop> </div>
+
+      <div>
+        <h2 class="alignement">Comment faire une bonne fosse ?</h2>
+        <p class="alignement">
+          Faire une fosse respectant les dimensions de bas facilite l'etude du sol, la detection des types de sols
+          trouvé, le prlèvement et la lecture a l'aide du code le code munsell afin de derterminer le type de sol avant
+          l'analyse au laboratoire</p>
+
+      </div>
+
+    </section>
+
+
+    <section class="etape">
+      <div>
+        <h2 class="alignement">Utilisation du code munsell </h2>
+        <p class="alignement">Après avoir fini la fosse, fait des prélèvement de chaque niveau de sol, on utilise le
+          code munsell pour savoir quel type de sol a chaque niveau et aussi avoir des echantillons pour l'analyse au
+          laboratoire.
+        </p>
+
+      </div>
+      <div class="image"><img src="../images/code.jpg"> </div>
+
+    </section>
+
+
+    <!-- ===== CONSEILS (contenu statique : il apparaît aussi au défilement, US4) ===== -->
+    <section class="conseils" id="conseils" aria-labelledby="titre-conseils">
+      <h2 id="titre-conseils">Ce qu'il faut retenir de la fosse pédologique :</h2>
+      <div class="conseils-grille">
+        <article class="conseil" data-revele>
+          <h3>Observer les différentes couches du sol</h3>
+          <p>La fosse permet d'identifier les horizons du sol, leurs couleurs, leurs textures et leurs épaisseurs.
+          </p>
+        </article>
+        <article class="conseil">
+          <h3>Identifier les contraintes du sol</h3>
+          <p>Elle permet de détecter des obstacles au développement des racines: cuirasse, compaction, cailloux, excès
+            d'eau et faible profondeur du sol.
+          </p>
+        </article>
+        <article class="conseil">
+          <h3>Déterminer l'amplitude agricole du terrain</h3>
+          <p>Les observations, complétées par les analyses de laboratoire, permettent d'évaluer les possibilités
+            agricole du terrain et d'orienter le choix des cutures.</p>
+        </article>
+      </div>
+    </section>
 
     <!-- TODO :
-      Présentez les analyses physico-chimiques de vos échantillons (pH, azote,
-      phosphore, potassium, matière organique…) : méthode, résultats, interprétation.
-      Ajoutez au moins un lien vers une ressource web fiable.
-      Ces résultats sont aussi ceux de analyseSol dans js/donnees.js.
-    -->
+      Présentez le projet et son intérêt : à quoi sert ce site, pour qui
+      (futurs élèves du cours de pédologie, agriculteurs), ce qu'on y apprend.
+      Donnez un accès direct aux trois catégories (cartographie, fosse,
+      analyses du sol) et à l'outil de recommandation. -->
+
+    <section class="section">
+      <div class="container">
+        <div class="info">
+          <div class="forme">Prêt a continuer l'aventure ?</div>
+          <h2>Continuer l'aventure avec nous</h2>
+          <p>Decouvrez Comment faire une analyses des échantillons de sol prélévés.
+          </p>
+
+          <div class="page-navigation">
+            <a href="index.html" class="arrange">← Retounez a la cartographie </menu></a>
+            <a href="cartographie.html" class="arrange">comprendre l'analyse →</a>
+          </div>
+        </div>
+      </div>
+
+    </section>
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
-  </footer>
+    <!-- ===== BOUTON « RETOUR EN HAUT » : caché au départ (classe cache) ===== -->
+    <button class="retour-haut cache" type="button" aria-label="Retour en haut de la page">↑</button>
+    <footer class="site-footer">
+      <div class="footer-tag">
+        <img src="/images/Logo.png" width="150px">
+      </div>
+      <div>
+        CartoDrone · Brief 3 · Décembre 2026 · Jules Christ KANGA
+      </div>
+    </footer>
 </body>
 
 </html>
