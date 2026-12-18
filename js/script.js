@@ -29,6 +29,8 @@ const affichageLargeur = document.querySelector('#largeur');
 
 const SEUIL_BOUTON = 400; // en pixels : au-delà, le bouton « retour en haut » apparaît
 const LARGEUR_ORDINATEUR = 700; // même valeur que la media query du CSS
+
+
 window.addEventListener('scroll', () => {
 
     if (window.scrollY > SEUIL_BOUTON) {
