@@ -456,7 +456,7 @@ footer p {
 .page-navigation {
   display: flex;
   flex-direction: row;
-  gap: 800px;
+  gap: 700px;
   font-size: 1.3rem;
 }
 
@@ -661,7 +661,9 @@ footer p {
 .image {
   display: flex;
   object-fit: cover;
-  width: 2800px;
-  height: 300px;
-  margin-right: 80px;
+  width: 800px;
+
+  align-items: end;
+  margin-right: 100px;
+
 }
