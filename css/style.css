@@ -683,9 +683,9 @@ footer p {
 
 .image {
   display: flex;
+  flex-wrap: wrap;
   object-fit: cover;
-  width: 800px;
-
+  width: 80%;
   align-items: end;
   margin-right: 100px;
 
