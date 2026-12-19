@@ -1,45 +1,178 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Choisissez une culture : l'outil indique si elle peut réussir sur ce sol et quelles quantités d'éléments ajouter.">
-  <title>Recommandation — CartoDrone</title>
+  <meta name="description"
+    content="CartoDrone : cartographie par drone d'une parcelle, fosse pédologique, analyses du sol et outil de recommandation de cultures.">
+  <title>Recommandation | CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
-  <script src="../js/donnees.js" defer></script>
   <script src="../js/script.js" defer></script>
+  <link href="../images/Logo.png" rel="icon">
 </head>
+
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html" aria-current="page">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
+  <header class="entete" id="haut">
+    <!-- logo du site -->
+    <a href="../index.html" class="logo">
+      <img src="../images/Logo.png" class="logo" alt="Logo du site CartoDrone">
+    </a>
+    <!-- Bouton burger -->
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu-principal">
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="sr-only">Menu</span>
+    </button>
+    <nav aria-label="Menu principal" class="menu" id="menu-principal">
+      <ul class="nav btn" role="navigation" aria-label="Menu principal">
+        <li><a href="../index.html">ACCUEIL</a></li>
+        <li><a href="cartographie.html">CARTOGRAPHIE</a></li>
+        <li><a href="fosse.html" aria-current="page">FOSSE PEDAGOGIQUE</a></li>
+        <li><a href="analyses.html">ANALYSE DU SOL</a></li>
+        <li><a href="recommandation.html">RECOMMANDATION</a></li>
+        <li><a href="a-propos.html">À PROPOS</a></li>
+        <li><a href="contact.html" class="hero-btn">CONTACT</a></li>
       </ul>
     </nav>
-  </header>
 
+  </header>
   <main>
-    <h1>Outil de recommandation de cultures</h1>
+
+    </section>
+
+    <section class="accueil">
+
+      <div class="page-copy">
+        <h1 class="transformation">Qu'est-ce que recommander une culture ?</h1>
+        <p>La recommandation d'une culture consiste à identifier les plantes les mieux adaptées aux caractéristiques
+          d'une parcelle agricole. Elle intervient après les travaux préliminaires, la cartographie, l'etude de la fosse
+          pédologique et les analyses du sol.</p>
+      </div>
+      <div class="payer">
+        <img src="../images/">
+      </div>
+    </section>
+
+    <section class="etape">
+      <div class="images"><img src="../images/importanceAnalyse.png"> </div>
+
+      <div>
+        <h2 class="alignement">Début de l'analyse sur le terrain</h2>
+        <p class="alignement">l'analyse du sol commence directement sur la parcelle agricole, avant même l'envoi des
+          échantillons au laboratoire. Cette première étapes consiste à observer le terrain, examiner le sol et
+          recueillir des informations permettant de comprendre ses caractériques et savoir les types de sol a l'aide du
+          code Munsell.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <section class="etape">
+      <div>
+        <h2 class="alignement">Prendre des mesures </h2>
+        <p class="alignement">Après avoir fini la fosse, il ne faut jamais oublier de decrire son environement et de
+          prendre des mesures de chaque niveau du sol afin de savoir combien de sol constitue notre sol aussi la
+          profondeur de chaque sol. C'est une opération qui permet de déterminer quantitativement une caractéristique
+          d'un terrain à l'aide d'un instrument adapté. Elle permet de connaître la longeur et la largeur de la
+          parcelle, la superficie totale du terrain, la distance entre les différents points, la pente et les
+          différences d'altitude, la profondeur du sol et certains horizons. Elle permet aussi d'évaluer l'épaisseur des
+          horizons et la profondeur disponible pour le développement des racines.
+        </p>
+
+      </div>
+      <div class="image"><img src="../images/mesure.jpeg"> </div>
+
+    </section>
+
+    <section class="etape">
+      <div class="images"><img src="../images/Code.jpeg" alt="Code Munsell"> </div>
+      <div>
+        <h2 class="alignement">Utilisation du code Munsell</h2>
+        <p class="alignement">Le code Munsell est un système de référence utilisé en pédologie pour identifier et
+          décrire précisement la couleur du sol sur le terrain. Il permet à l'agroname de déterminer si le sol est brun,
+          rouge, jaune, gris, noir... en utilsant une charte de couleurs standardisée appelée Munsell Soil Color Charts
+        </p>
+
+      </div>
+    </section>
+
+    <section class="etape">
+      <div>
+        <h2 class="alignement">Exemple de resultat de l'analyse de sol a la DFS </h2>
+        <p class="alignement">Lanalyse du sol a permis de connaître les caractéristiques physique et chimique de la
+          parcelle expérimentale de la Digital Farming School(DFS). Elle aide à comprendre les qualités du sol, ses
+          éventuelles insuffisances et les améliorations nécesaires avant la mise en culture.
+        </p>
+
+      </div>
+      <div class="image"><img src="../images/resultat.png"> </div>
+
+    </section>
+
+
+    <!-- ===== CONSEILS (contenu statique : il apparaît aussi au défilement, US4) ===== -->
+    <section class="conseils" id="conseils" aria-labelledby="titre-conseils">
+      <h2 id="titre-conseils">Ce qu'il faut retenir de l'analyse :</h2>
+      <div class="conseils-grille">
+        <article class="conseil" data-revele>
+          <h3>Connaître la composition du sol</h3>
+          <p>L'analyse permet de determiner les caractéristiques physiques et chimiques du sol.
+          </p>
+        </article>
+        <article class="conseil">
+          <h3>Identifier les besoins et les insuffisances du sol</h3>
+          <p>Les résultats permettent de détecter les éventuelles carences, l'acidité et les contraintes pouvant limiter
+            le développement des cultures.
+          </p>
+        </article>
+        <article class="conseil">
+          <h3>Prendre de bonnes décisions agricoles</h3>
+          <p>L'interprétation des résultats aide à choisir les cultures adaptées et à déterminer les améliorations
+            nécessaires.</p>
+        </article>
+      </div>
+    </section>
 
     <!-- TODO :
-      L'utilisateur choisit une culture. La page lui indique :
-      - si la culture peut réussir ou non dans les conditions actuelles du sol ;
-      - les quantités de chaque élément à ajouter (par hectare et pour la parcelle).
-      Les données sont dans js/donnees.js (chargé avant script.js, voir le <head>),
-      la logique dans js/script.js, section OUTIL DE RECOMMANDATION.
-    -->
+      Présentez le projet et son intérêt : à quoi sert ce site, pour qui
+      (futurs élèves du cours de pédologie, agriculteurs), ce qu'on y apprend.
+      Donnez un accès direct aux trois catégories (cartographie, fosse,
+      analyses du sol) et à l'outil de recommandation. -->
+
+    <section class="section">
+      <div class="container">
+        <div class="info">
+          <div class="forme">Prêt a continuer l'aventure ?</div>
+          <h2>Continuer l'aventure avec nous</h2>
+          <p>Decouvrez Comment faire une analyses des échantillons de sol prélévés.
+          </p>
+
+          <div class="page-navigation">
+            <a href="fosse.html" class="arrange">← Retounez à la fosse pédologique </menu></a>
+            <a href="recommandation.html" class="arrange">Recommander une culture →</a>
+          </div>
+        </div>
+      </div>
+
+    </section>
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
-  </footer>
+    <!-- ===== BOUTON « RETOUR EN HAUT » : caché au départ (classe cache) ===== -->
+    <button class="retour-haut cache" type="button" aria-label="Retour en haut de la page">↑</button>
+    <footer class="site-footer">
+      <div class="footer-tag">
+        <img src="/images/Logo.png" width="150px">
+      </div>
+      <div>
+        CartoDrone · Brief 3 · Décembre 2026 · Jules Christ KANGA
+      </div>
+    </footer>
 </body>
+
 </html>

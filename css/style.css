@@ -463,6 +463,7 @@ footer p {
   border-radius: var(--rayon);
   background: var(--carte);
   box-shadow: var(--ombre);
+  margin-bottom: 10px;
 }
 
 .conseil p {
