@@ -177,9 +177,53 @@
             </div>
           </div>
         </fieldset>
-
+        <fieldset class="reco-fieldset">
+          <legend>03. Elément nutritifs du sol</legend>
+          <p class="reco-unites">Toutes les qualités sont exprimées en kg/ha.</p>
+          <div class="reco-grille-form">
+            <div class="reco-champ">
+              <label for="azote">Azote (N)</label>
+              <input type="number" id="azote" min="0" step="0.1" placeholder="Ex: 100">
+            </div>
+            <div class="reco-champ">
+              <label for="phosphore">Phosphore(P₂O₅)</label>
+              <input type="number" id="phosphore" min="0" step="0.1" placeholder="Ex: 40">
+            </div>
+            <div class="reco-champ">
+              <label for="potassim">Potassim(K₂O)</label>
+              <input type="number" id="potassim" min="0" step="0.1" placeholder="Ex: 70">
+            </div>
+          </div>
+        </fieldset>
+        <p class="reco-avertissement">Les résultats doivent provenir d'une analyse réelle du sol. Les unités doivent
+          être respectées pour obtenir une comparaison pertinente.
+          être respectées pour obtenir une comparaison pertinente
+        </p>
+        <button type="submit" class="reco-bouton reco-bouton-large">
+          Analyse et recommander les cultures
+        </button>
+        <button type="reset" class="reco-reset">
+          Effacer les informations
+        </button>
       </form>
     </section>
+    <!-- Les résultats-->
+    <section class="reco-resultats" id="resultats-recommandation" aria-live="polite"
+      aria-label="Résultats de la recommandation" hidden>
+      <div class="reco-resultats-entete">
+        <span class="reco-surtire">RESULTATS DE L'ANALYSE</span>
+        <h2>Vos recommandation agricoles</h2>
+        <p id="reco-nom-parcelle"></p>
+      </div>
+      <div id="reco-liste-resultats" class="reco-liste-resultats">
+
+      </div>
+      <p class="reco-note-finale">
+        Ces résultats constituent une aide à la décision. Ils ne garantissent pas le rendement. Le climat, la
+        pluviométrie, la disponibilité en eau, la variété et les pratiques agricoles doivent être prise en compte
+      </p>
+    </section>
+
 
 
 
