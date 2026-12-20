@@ -265,8 +265,6 @@ footer p {
   }
 
 
-
-
   body {
     margin: 0;
     width: 100%;
@@ -337,7 +335,18 @@ footer p {
     border-bottom-left-radius: 10px;
   }
 
+
+
+
+
 }
+
+
+
+
+
+
+
 
 
 .payer {
@@ -841,4 +850,19 @@ footer p {
   font-weight: bold;
   cursor: pointer;
   transition: background-color 0.3s;
+}
+
+.contact-bouton:hover {
+  background-color: var(--green);
+}
+
+.contact-bouton:focus-visible {
+  outline-offset: 3px;
+  outline: 3px solid var(--soleil);
+}
+
+.message-confirmation {
+  margin-top: 15px;
+  color: var(--vert);
+  font-weight: bold;
 }
