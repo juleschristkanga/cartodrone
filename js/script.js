@@ -128,6 +128,26 @@ window.addEventListener('scroll', () => {
 
 
 // ===== OUTIL DE RECOMMANDATION (pages/recommandation.html) =====
+const formulaireReco = document.querySelector('#fomaulaire-recommandation');
+if (formulaireReco) {
+    const resultatReco = document.querySelector('#resultats-recommandation');
+    const listeReco = document.querySelector('#reco-nom-parcelle')
+    //récupération des éléments du formumlaire
+    const champParcelle = document.querySelector('#parcelle');
+    const champSurface = document.querySelector('#surface');
+    const champTexture = document.querySelector('#texture');
+    const champPH = document.querySelector('#ph');
+    const champMO = document.querySelector('#matiere-organique');
+    const champAzote = document.querySelector('#azote');
+    const champPhosphore = document.querySelector('#phosphore');
+    const champPotassium = document.querySelector('#potasium');
+
+    function preRemplirSol() {
+
+    }
+
+
+}
 
 
 // ===== FORMULAIRE DE CONTACT (pages/contact.html) =====

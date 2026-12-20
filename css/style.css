@@ -996,3 +996,82 @@ footer p {
   padding: 50px 0;
   text-align: center;
 }
+
+.reco-introduction>p {
+  max-width: 800px;
+  margin: 15px auto 35px;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.reco-introduction h2,
+.reco-tire h2 {
+  font-size: clamp(1.7rem, 4vw, 2.3rem);
+}
+
+.reco-avantages {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.reco-avantage {
+  padding: 25px 18px;
+  border-radius: var(--rayon);
+  background: var(--carte);
+  box-shadow: var(--ombre);
+}
+
+.reco-avantage span {
+  font-size: 2.2rem;
+}
+
+.reco-avantage p {
+  color: var(--muted);
+
+}
+
+.reco-avantage h3 {
+  color: var(--vert-fonce);
+}
+
+.reco-outil {
+  margin: 45px 0;
+  padding: 35px;
+  border-radius: 18px;
+  background: var(--carte);
+  box-shadow: var(--shadow);
+
+}
+
+.reco-titre {
+  margin-bottom: 35px;
+  text-align: center;
+}
+
+.reco-surtitre {
+  color: var(--green);
+  font-size: 0.8rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.reco-tire p {
+  max-width: 650px;
+  margin: auto;
+  color: var(--muted);
+}
+
+.reco-fieldset {
+  margin: 25px 0;
+  padding: 25px;
+  border: 1px solid #dce8dc;
+  border-radius: 12px;
+}
+
+.reco-fieldset legend {
+  padding: 0 10px;
+  color: var(--vert-fonce);
+  font-size: 1.1rem;
+  font-weight: bold;
+}
