@@ -143,8 +143,36 @@ if (formulaireReco) {
     const champPotassium = document.querySelector('#potasium');
 
     function preRemplirSol() {
+        if (typeof analyseSol === 'undefined') {
+            return;
+        }
+
+        const correspondances = [
+            [champParcelle, analyseSol.parcelle],
+            [champSurface, analyseSol.surfaceHa],
+            [champTexture, analyseSol.texture],
+            [champPH, analyseSol.ph],
+            [champMO, analyseSol.azote],
+            [champPotassium, analyseSol.potassium],
+        ];
+        correspondances.forEach(([champ, valeur]) => {
+            if (valeur !== null && valeur !== undefined) {
+                champ.value = valeur;
+            }
+        })
 
     }
+    preRemplirSol();
+
+    //comparer les caractéristique du sol aux besoins d'une culture
+
+    function evaluerCulture(sol, culture) {
+        let score = 0;
+        let totalPoints = 0;
+        const observations = [];
+        totalPoints += 30;
+    }
+
 
 
 }
