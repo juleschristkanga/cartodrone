@@ -47,13 +47,108 @@
       <P>Un question sur la cartographie par drone, l'analyse de votre sol ou les recommandations agricoles ? Nous
         sommes à votre écoute.</P>
     </section>
+    <section class="contact-contenu">
+      <div class="contact-infos">
+        <h2>Restons en contact</h2>
+        <p>Utilise nos coordonnées ou remplissez le formulaire pour nous faire parvenir votre demande</p>
+        <div class="contact-item">
+          <span>📧</span>
+          <div>
+            <h3>E-mail</h3>
+            <p>contact@cartoDrone.com</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span>📍</span>
+          <div>
+            <h3>Localisation</h3>
+            <p>Yamoussokro, Côte d'Ivoire</p>
+          </div>
+        </div>
 
+        <div class="contact-item">
+          <span>🌱</span>
+          <div>
+            <h3>Notre domaine</h3>
+            <p>Cartographie, pédologie et agriculture.</p>
+          </div>
+        </div>
+        <div class="contact-note">
+          <h3>Votre agriculture, notre priorité !</h3>
+          <p>Ensemble, valorisons les données du sol pour une agriculture plus performante.</p>
+        </div>
+      </div>
+
+      <div class="contact-formulaire">
+        <h2>Envoyez-nous un message</h2>
+        <form id="formulaire-contact">
+          <div class="champ">
+            <label for="nom">Nom complet *</label>
+            <input type="text" id="nom" name="nom" placeholder="Votre nom complet" required>
+          </div>
+          <div class="champ">
+            <label for="telephone">Téléphone</label>
+            <input type="tel" id="telephone" name="telephone" placeholder="+225 00 00 00 00 00">
+          </div>
+          <div class="champ">
+            <label for="profil">Vous êtes *</label>
+            <select id="profil" name="profil" required>
+              <option value="">Choisissez votre profil</option>
+              <option value="Agriculteur">Agriculteur</option>
+              <option value="Etudiant">Etudiant</option>
+              <option value="Enseignant">Enseignant</option>
+              <option value="Chercheur">Chercheur</option>
+              <option value="Autres">Autres</option>
+            </select>
+          </div>
+          <div class="champ">
+            <label for="sujet">Sujet de votre demande *</label>
+            <select id="sujet" name="sujet" required>
+              <option value="">Choisissez</option>
+              <option value="Cartographie par drone">Cartographie par drone</option>
+              <option value="Fosse pédologique">Fosse pédologique</option>
+              <option value="Analyse du sol">Analyse du sol</option>
+              <option value="Recommandation agricole">Recommandation agricole</option>
+              <option value="Autre recommandation">Autre recommandation</option>
+            </select>
+          </div>
+
+
+          <div class="champ">
+            <label for="culture">Culture concernée *</label>
+            <select id="sujet" name="sujet" required>
+              <option value="">Choisissez</option>
+              <option value="Manioc">Manioc</option>
+              <option value="Maïs">Maïs</option>
+              <option value="Riz">Riz</option>
+              <option value="Cacao">Cacao</option>
+              <option value="Iganme">Igname</option>
+              <option value="Autre recommandation">Autre recommandation</option>
+            </select>
+          </div>
+          <p class="contact-obligatoire">* Les champs marqués sont obligatoire </p>
+          <button type="submit" class="contact-bouton">
+            Envoyez le message
+          </button>
+          <p id="message-confirmation" class="message-confirmation" role="status" aria-live="polite"></p>
+
+        </form>
+      </div>
+    </section>
 
   </main>
 
   <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
-  </footer>
+    <!-- ===== BOUTON « RETOUR EN HAUT » : caché au départ (classe cache) ===== -->
+    <button class="retour-haut cache" type="button" aria-label="Retour en haut de la page">↑</button>
+    <footer class="site-footer">
+      <div class="footer-tag">
+        <img src="/images/Logo.png" width="150px">
+      </div>
+      <div>
+        CartoDrone · Brief 3 · Décembre 2026 · Jules Christ KANGA
+      </div>
+    </footer>
 </body>
 
 </html>
