@@ -1,28 +1,43 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Contactez l'auteur du projet CartoDrone pour une question ou une demande de conseil.">
-  <title>Contact — CartoDrone</title>
+  <meta name="description"
+    content="CartoDrone : cartographie par drone d'une parcelle, fosse pédologique, analyses du sol et outil de recommandation de cultures.">
+  <title>Contact | CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
   <script src="../js/script.js" defer></script>
+  <link href="../images/Logo.png" rel="icon">
 </head>
+
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html" aria-current="page">Contact</a></li>
+  <header class="entete" id="haut">
+    <!-- logo du site -->
+    <a href="../index.html" class="logo">
+      <img src="../images/Logo.png" class="logo" alt="Logo du site CartoDrone">
+    </a>
+    <!-- Bouton burger -->
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu-principal">
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="burger-barre" aria-hidden="true"></span>
+      <span class="sr-only">Menu</span>
+    </button>
+    <nav aria-label="Menu principal" class="menu" id="menu-principal">
+      <ul class="nav btn" role="navigation" aria-label="Menu principal">
+        <li><a href="../index.html">ACCUEIL</a></li>
+        <li><a href="cartographie.html">CARTOGRAPHIE</a></li>
+        <li><a href="fosse.html" aria-current="page">FOSSE PEDAGOGIQUE</a></li>
+        <li><a href="analyses.html">ANALYSE DU SOL</a></li>
+        <li><a href="recommandation.html">RECOMMANDATION</a></li>
+        <li><a href="a-propos.html">À PROPOS</a></li>
+        <li><a href="contact.html" class="hero-btn">CONTACT</a></li>
       </ul>
     </nav>
+
   </header>
 
   <main>
@@ -40,4 +55,5 @@
     <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
   </footer>
 </body>
+
 </html>
