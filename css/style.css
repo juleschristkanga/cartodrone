@@ -793,3 +793,52 @@ footer p {
 .champ {
   margin-bottom: 20px;
 }
+
+.champ label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--vert-fonce);
+}
+
+.champ input,
+.champ select,
+.champ textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid var(--creme);
+  border-radius: 8px;
+  font: inherit;
+  background-color: var(--carte);
+  color: #1f2a1f;
+}
+
+.champ input:focus,
+.champ select:focus,
+.champ textarea:focus {
+  outline: 2px solid var(--green);
+  border-color: var(--green);
+
+}
+
+.champ textarea {
+  resize: vertical;
+}
+
+.contact-obligatoire {
+  font-size: 0.85rem;
+  color: var(--leaf)
+}
+
+.contact-bouton {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--green);
+  color: var(--carte);
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
