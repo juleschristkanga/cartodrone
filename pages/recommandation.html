@@ -156,7 +156,24 @@
           <div class="reco-grille-form">
             <div class="reco-champ">
               <label for="texture">Texture du sol *</label>
-              <select id="texture" required></select>
+              <select id="texture" required>
+                <option value="">Selectionnez la texture</option>
+                <option value="sableuse">Sableuse</option>
+                <option value="Sablo-limoneuse">Sablo-limoneuse</option>
+                <option value="limoneuse">Limoneuse</option>
+                <option value="limono-argileuse">Limono-argileuse</option>
+                <option value="argileuse">Argileuse</option>
+
+              </select>
+            </div>
+
+            <div class="reco-champ">
+              <label for="ph">PH du sol *</label>
+              <input type="number" id="ph" min="0" max="14" step="0.1" placeholder="Ex: 6.1" required>
+            </div>
+            <div class="reco-champ">
+              <label for="matiere-organique">Matière organique (%)</label>
+              <input type="number" id="matiere-organique" min="0" max="100" step="0.1" placeholder="Ex: 2.5">
             </div>
           </div>
         </fieldset>
