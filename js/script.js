@@ -171,6 +171,16 @@ if (formulaireReco) {
         let totalPoints = 0;
         const observations = [];
         totalPoints += 30;
+        if (sol.ph >= culture.phMin && sol.ph <= culture.phMax) {
+            score += 30;
+            observations.push('PH adapté');
+        }
+        else if (sol.ph < culture.phMin) {
+            observations.push('PH trop acide pour cette culture')
+
+        } else {
+            observations.push('PH trop élévé pour cette culture');
+        }
     }
 
 
